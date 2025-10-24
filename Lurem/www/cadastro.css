@@ -1,0 +1,138 @@
+/* ========================================================== */
+/* 1. ESTILOS GERAIS (Tags e Resets) */
+/* ========================================================== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    position: absolute;
+    top: 24%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.3vw;
+    color: rgb(0, 0, 0);
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 0.15vw;
+}
+
+label, select, button {
+    display: block;
+    margin-top: 4px;
+}
+
+label {
+    margin-top: 20px;
+    color: gray;
+    font-size: 14px;
+    padding-bottom: 0.4vw;
+}
+
+input {
+    transition: border-bottom-color 2s;
+}
+
+button {
+    border: none;
+    width: 100%;
+    height: 2.5vw;
+}
+
+button:hover {
+    background-color: rgb(200, 200, 200);
+    cursor: pointer;
+}
+
+
+/* ========================================================== */
+/* 2. ESTILOS POR CLASSE (.classes) */
+/* ========================================================== */
+
+/* Estilos para o link "vis" */
+.vis {
+    /* Mantenha seus estilos de posicionamento aqui */
+    color: solid black;
+    font-weight: bold;
+    position: absolute;
+    left: 47%;
+    top: 97%;
+    font-size: 0.5vw;
+}
+.vis a,
+.vis a:active {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Estilos para o link "logar" */
+.logar {
+    /* Mantenha seus estilos de posicionamento aqui */
+    color: solid black;
+    font-weight: bold;
+    position: absolute;
+    left: 95.78vw;
+    margin: 0;
+    border: none;
+    font-size: 0.7vw;
+}
+.logar a,
+.logar a:active {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ========================================================== */
+/* 3. ESTILOS POR ID (#ids) */
+/* ========================================================== */
+
+/* Estilos do Formulário Container */
+#formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 51%;
+    left: 50.6%;
+    transform: translate(-50%, -50%);
+    width: 13.5vw;
+    height: auto;
+}
+
+/* Estilos dos Campos de Input (Borda e Largura) */
+#nome,
+#email,
+#senha,
+#telefone,
+#sobrenome {
+    width: 20vw;
+    border-top: 0px;
+    border-right: 0px;
+    border-left: 0px;
+    border-color: rgb(247, 247, 247);
+}
+
+/* Estilos de Foco (quando o campo está selecionado) */
+#senha:focus,
+#email:focus,
+#nome:focus,
+#telefone:focus,
+#sobrenome:focus {
+    border-color: black;
+    outline: none;
+}
+
+/* Estilos para o botão "bots" */
+#bots {
+    color: gray;
+}
+
+/* Estilos para o texto de Termos */
+#termos {
+    font-size: 0.45vw;
+    top: 50%;
+    text-align: center;
+}

@@ -1,0 +1,145 @@
+/* ========================================================== */
+/* 1. GERAL / RESET BÁSICO */
+/* ========================================================== */
+body {
+    margin: 0;
+    padding: 0; 
+    /* Padding-top: Cria o espaço para a barra de navegação fixa (60px) */
+    padding-top: 60px; 
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; 
+    overflow-x: hidden; 
+        
+    
+}
+body::-webkit-scrollbar {
+    display: none;
+}
+
+/* ========================================================== */
+/* 2. VÍDEO DE FUNDO (Elemento fixo no body) */
+/* ========================================================== */
+#video-background {
+    min-width: 100%; 
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: cover; 
+    
+    /* CRUCIAL: Fixa o vídeo e o envia para trás */
+    position: fixed; 
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -100; /* Camada mais baixa */
+}
+
+
+/* ========================================================== */
+/* 3. BARRA DE NAVEGAÇÃO SUPERIOR FIXA (#navbar) - MAIOR ESPAÇAMENTO */
+/* ========================================================== */
+#navbar {
+    /* ... (Propriedades inalteradas) ... */
+    position: fixed;/*deixa a barra fixa no topo*/
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px; 
+    background-color: rgba(0, 0, 0, 0.85); 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    z-index: 1000; 
+    display: flex; 
+    align-items: center; 
+ 
+}
+
+#navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex; 
+    width: 100%; 
+    align-items: center;
+}
+
+
+#navbar ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 30px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#navbar ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Estilos para Logo e Texto dentro da Navbar */
+.logo {
+    width: 4vw; 
+    height: auto;
+    margin-right: 10px;
+}
+
+.logoescrito {
+    color: white;
+    font-weight: bold;
+    font-size: 0.7vw;
+    /* ALTERAÇÃO CRUCIAL: Aumenta a margem à direita para criar o espaço. */
+    margin-right: 150px; /* Ajuste este valor (150px é um bom começo) */
+}
+
+
+/* ========================================================== */
+/* 4. PRIMEIRA SEÇÃO (HOME - O CONTEÚDO VISÍVEL SOBRE O VÍDEO) */
+/* ========================================================== */
+.home {
+    /* CRUCIAL: Ocupa a altura da tela (100vh - altura da navbar) */
+    height: calc(100vh - 60px); 
+    position: relative;
+    overflow: hidden;
+    /* Fundo transparente para ver o vídeo */
+    background-color: transparent; 
+}
+
+/* Estilo do Conteúdo da Primeira Seção (#a1) */
+.secao-primeira {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%; 
+    width: 100%;
+    color: white;
+    text-align: center;
+    z-index: 10; 
+    position: relative; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.secao-primeira h1 {
+    font-size: 3vw;
+    margin: 0;
+}
+
+
+/* ========================================================== */
+/* 5. CONTEÚDO ROLÁVEL (#secoes, #a2 em diante) */
+/* ========================================================== */
+#secoes { 
+    padding: 40px 20px;
+    /* Fundo sólido para COBRIR o vídeo nas seções seguintes */
+    background-color: #f4f4f4; 
+    position: relative; 
+    z-index: 1; 
+}
+
+/* Estilos das Seções Roláveis (a2, a3, etc.) */
+.secao {
+    padding: 30px;
+    margin-bottom: 40px;
+    background-color: #ffffff; 
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}

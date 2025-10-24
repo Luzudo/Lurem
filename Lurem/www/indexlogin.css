@@ -1,0 +1,102 @@
+/* ========================================================== */
+/* 1. ESTILOS GERAIS (Tags e Interações) */
+/* ========================================================== */
+
+/* Estilos para o Título (h1) */
+h1 {
+    position: absolute;
+    top: 32%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.3vw;
+    color: rgb(0, 0, 0);
+}
+
+/* Estilos para todos os botões */
+button {
+    border: none;
+    width: 154%;
+    height: 2.5vw;
+}
+
+/* Estilos ao passar o mouse sobre o botão */
+button:hover {
+    background-color: rgb(200, 200, 200);
+    cursor: pointer;
+}
+
+/* Estilos para todas as labels */
+label {
+    font-weight: bold;
+    margin-top: 0.15vw;
+    margin-bottom: 0.15vw;
+}
+
+/* Estilos para todos os inputs */
+input {
+    transition: border-bottom-color 2s ease;
+}
+
+
+/* ========================================================== */
+/* 2. ESTILOS POR CLASSE (.classes) */
+/* ========================================================== */
+
+/* Estilos para o link "cadastro" */
+.cadastro {
+    color: solid black;
+    font-weight: bold;
+    position: absolute;
+    left: 95.78vw;
+    margin: 0;
+    border: none;
+    font-size: 0.7vw;
+}
+
+/* Estilos para o link dentro de "cadastro" */
+.cadastro a,
+.cadastro a:active {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ========================================================== */
+/* 3. ESTILOS POR ID (#ids) */
+/* ========================================================== */
+
+/* Estilos para o botão/span com ID "bots" */
+#bots {
+    color: gray;
+}
+
+/* Estilos do Formulário/Container de Login (#logar) */
+#logar {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    position: absolute;
+    top: 48.5%;
+    left: 47%;
+    transform: translate(-50%, -50%);
+    width: 13.5vw;
+    height: auto;
+}
+
+/* Estilos para os campos de email e senha */
+#email,
+#senha {
+    margin-bottom: 1.5vh;
+    width: 150%;
+    padding: 0.5vh;
+    border-top: 0px;
+    border-right: 0px;
+    border-left: 0px;
+    outline: none;
+}
+
+/* Estilos de Foco (quando o campo está selecionado) */
+#email:focus,
+#senha:focus {
+    border-bottom: 2px solid #000000;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="imagens/LFATicons.png">
+    <link rel="stylesheet" href="cadastro.css">
+    
+    <title>Lurem -- Criar conta</title>
+</head>
+<body>
+    
+    <h1>Crie uma conta</h1>
+    
+    <div id="formulario">
+        <form id="formCadastro"> 
+        
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Nome" autocomplete="given-name" required>
+
+            <label for="sobrenome">Sobrenome:</label>
+            <input type="text" id="sobrenome" name="sobrenome" placeholder="Sobrenome" autocomplete="family-name" required>
+        
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="nome@exemplo.com" autocomplete="email" required>
+        
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" 
+            placeholder="(11)98765-4321" autocomplete="tel" required>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" minlength="8" autocomplete="new-password" required>
+            <br>
+            <br>
+
+            <p id="termos">Ao criar uma conta, você concorda com nossos <a href="termosdeservico.html" target="_blank">Termos de serviço</a> e confirma que leu e compreendeu nossa <a href="politicadeprivacidade.html" target="_blank">Política de privacidade</a></p>
+            <br>
+            <br>
+
+            <button type="button" onclick = 'cadastrarUsuario()'><span id="bots">Cadastrar</span></button>
+            
+
+        </form>
+    </div>
